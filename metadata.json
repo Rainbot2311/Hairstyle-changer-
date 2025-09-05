@@ -1,0 +1,5 @@
+{
+  "name": "AI Hairstyle Advisor",
+  "description": "Upload a photo and describe your personality to get a personalized hairstyle suggestion, complete with an AI-generated image of your new look.",
+  "requestFramePermissions": []
+}
